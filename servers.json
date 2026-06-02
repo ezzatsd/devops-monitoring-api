@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "api-prod-1",
+    "host": "httpbin.org",
+    "port": 443,
+    "status": "unknown",
+    "tags": ["api", "prod"]
+  },
+  {
+    "id": 2,
+    "name": "api-prod-2",
+    "host": "httpbin.org",
+    "port": 443,
+    "status": "unknown",
+    "tags": ["api", "prod"]
+  },
+  {
+    "id": 3,
+    "name": "local-dev",
+    "host": "localhost",
+    "port": 8000,
+    "status": "unknown",
+    "tags": ["dev"]
+  }
+]

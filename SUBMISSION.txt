@@ -1,0 +1,11 @@
+GitHub repository link:
+https://github.com/ezzatsd/devops-monitoring-api
+
+Project path inside the repository:
+/
+
+Run command:
+uvicorn main:app --reload --port 8000
+
+Swagger UI:
+http://localhost:8000/docs
